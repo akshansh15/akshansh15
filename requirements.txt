@@ -1,0 +1,6 @@
+python 
+fastapi
+pydantic
+sqlalchemy
+typing
+jinja2
